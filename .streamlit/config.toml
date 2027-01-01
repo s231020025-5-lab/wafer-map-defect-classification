@@ -1,0 +1,6 @@
+[server]
+# Same limit as MAX_FILE_BYTES in src/inputs.py. Streamlit's default is 200 MB.
+maxUploadSize = 5
+
+[theme]
+primaryColor = "#257de0"
