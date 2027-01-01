@@ -1,0 +1,14 @@
+{
+  "name": "custom_cnn",
+  "display_name": "Custom CNN",
+  "filters": [32, 64, 128, 256],
+  "batchnorm_momentum": 0.9,
+  "dropout": 0.4,
+  "batch_size": 128,
+  "max_none_train": 20000,
+  "early_stopping_patience": 8,
+  "reduce_lr_patience": 3,
+  "stages": [
+    {"name": "from scratch", "learning_rate": 0.001, "epochs": 30}
+  ]
+}

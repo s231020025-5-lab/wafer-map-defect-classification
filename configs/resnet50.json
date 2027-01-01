@@ -1,0 +1,15 @@
+{
+  "name": "resnet50",
+  "display_name": "ResNet50",
+  "weights": "imagenet",
+  "image_size": 96,
+  "dropout": 0.3,
+  "batch_size": 128,
+  "max_none_train": 20000,
+  "early_stopping_patience": 8,
+  "reduce_lr_patience": 3,
+  "stages": [
+    {"name": "head only", "learning_rate": 0.001, "epochs": 10},
+    {"name": "fine-tuning", "learning_rate": 0.0001, "epochs": 30, "unfreeze_from": "conv5_block1_1_conv"}
+  ]
+}
