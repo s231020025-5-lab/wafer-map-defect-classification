@@ -1,0 +1,7 @@
+{
+  "name": "custom_cnn",
+  "display_name": "Custom CNN",
+  "test_accuracy": 0.9484,
+  "test_macro_f1": 0.8226,
+  "keras_version": "3.15.1"
+}
