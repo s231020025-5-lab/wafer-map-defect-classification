@@ -1,0 +1,52 @@
+{
+  "config": {
+    "name": "resnet50",
+    "display_name": "ResNet50",
+    "weights": "imagenet",
+    "image_size": 96,
+    "dropout": 0.3,
+    "batch_size": 128,
+    "max_none_train": 20000,
+    "early_stopping_patience": 8,
+    "reduce_lr_patience": 3,
+    "stages": [
+      {
+        "name": "head only",
+        "learning_rate": 0.001,
+        "epochs": 10
+      },
+      {
+        "name": "fine-tuning",
+        "learning_rate": 0.0001,
+        "epochs": 30,
+        "unfreeze_from": "conv5_block1_1_conv"
+      }
+    ]
+  },
+  "seed": 42,
+  "training_maps_used": 37785,
+  "class_weights": {
+    "Center": 1.3994,
+    "Donut": 10.7926,
+    "Edge-Loc": 1.1643,
+    "Edge-Ring": 0.6203,
+    "Loc": 1.6793,
+    "Near-full": 42.4074,
+    "Random": 7.0442,
+    "Scratch": 5.0766,
+    "none": 0.2099
+  },
+  "epochs_run": 40,
+  "best_epoch": 40,
+  "best_val_macro_f1": 0.7029647827148438,
+  "training_minutes": 27.4,
+  "environment": {
+    "python": "3.13.18",
+    "tensorflow": "2.22.0",
+    "keras": "3.15.1",
+    "gpu": "Tesla T4",
+    "cuda": "none",
+    "ram_gb": 13.6,
+    "cpu_cores": 2
+  }
+}

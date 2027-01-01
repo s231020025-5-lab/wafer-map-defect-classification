@@ -1,0 +1,26 @@
+{
+  "total_maps_in_file": 811457,
+  "labelled_before": 172950,
+  "repeated_copies_removed": 3242,
+  "conflicting_label_removed": 28,
+  "remaining": 169680,
+  "original_size_min": [
+    15,
+    3
+  ],
+  "original_size_max": [
+    212,
+    204
+  ],
+  "split_sizes": {
+    "train": 118776,
+    "val": 25452,
+    "test": 25452
+  },
+  "identical_maps_between_splits": {
+    "train_test": 0,
+    "train_val": 0,
+    "val_test": 0
+  },
+  "test_wafers_sharing_a_lot_with_training": 0.9845
+}

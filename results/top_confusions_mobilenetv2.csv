@@ -1,0 +1,11 @@
+True class,Predicted as,Count,Share of true class
+none,Edge-Loc,729,0.034
+none,Loc,431,0.02
+none,Center,411,0.019
+none,Scratch,352,0.016
+Edge-Ring,Edge-Loc,66,0.046
+Loc,Edge-Loc,62,0.116
+Edge-Loc,none,46,0.06
+Loc,none,42,0.078
+none,Edge-Ring,40,0.002
+Loc,Scratch,37,0.069

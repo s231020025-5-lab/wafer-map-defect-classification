@@ -1,0 +1,4 @@
+Model,Accuracy,Macro precision,Macro recall,Macro F1,Weighted F1,Validation macro F1,CPU ms/image,CPU std (ms),GPU ms/image,Size (MB),Parameters
+Custom CNN,0.9484,0.7658,0.9037,0.8226,0.953,0.8132,5.59,0.6,1.4,1.63,391593
+MobileNetV2,0.9024,0.6336,0.8702,0.7164,0.9168,0.7316,17.2,1.21,5.69,9.67,2269513
+ResNet50,0.8625,0.6404,0.8646,0.7049,0.8901,0.703,42.38,4.26,9.05,95.09,23606153
