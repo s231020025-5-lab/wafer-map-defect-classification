@@ -1,0 +1,9 @@
+# Training and evaluation. Google Colab already has all of these installed.
+tensorflow>=2.19
+numpy<2.5
+pandas
+scikit-learn
+matplotlib
+pillow
+kagglehub
+psutil

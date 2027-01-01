@@ -1,0 +1,10 @@
+# Dashboard only (Streamlit Cloud installs this file). Training uses requirements-train.txt.
+# Versions are exact because they were tested together. TensorFlow 2.22 does not start with NumPy 2.6.
+# Keras is newer than Colab's on purpose: new Keras can load models saved by older Keras.
+tensorflow-cpu==2.22.1
+keras==3.16.0
+numpy==2.4.4
+streamlit==1.69.0
+pandas==3.1.2
+altair==6.4.0
+pillow==13.0.0

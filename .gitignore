@@ -1,0 +1,18 @@
+# Secrets
+kaggle.json
+.env
+.streamlit/secrets.toml
+
+# Dataset (too large, downloaded by notebook 01)
+data/
+*.pkl
+wm811k_64.npz
+
+# Shared by download link instead, see models/MODELS.md
+models/resnet50.keras
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
